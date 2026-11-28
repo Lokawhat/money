@@ -1,0 +1,10 @@
+{
+  "name": "Daily Savings Tracker",
+  "short_name": "Daily Savings",
+  "description": "Date-locked daily savings tracker with PIN-protected deletion and missing-day calendar tracking.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111316",
+  "theme_color": "#17191d",
+  "orientation": "portrait"
+}
